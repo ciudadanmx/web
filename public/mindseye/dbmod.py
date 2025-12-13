@@ -2,6 +2,8 @@
 
 import csv, cgi, cgitb
 
+import utils.transport
+import utils.session
 def recordGuess(item, guess):
     """ Log a guess for an item in the database """
     rows = []
